@@ -1,0 +1,74 @@
+[
+  {
+    "year": 2018,
+    "revenue": 136819,
+    "operating": 27524,
+    "net": 30736,
+    "cash": 47971,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm",
+    "section": "2019 Form 10-K · Consolidated Statements of Income (p. 51) · Consolidated Statements of Cash Flows (p. 54)"
+  },
+  {
+    "year": 2019,
+    "revenue": 161857,
+    "operating": 34231,
+    "net": 34343,
+    "cash": 54520,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204420000008/goog10-k2019.htm",
+    "section": "2019 Form 10-K · Consolidated Statements of Income (p. 51) · Consolidated Statements of Cash Flows (p. 54)"
+  },
+  {
+    "year": 2020,
+    "revenue": 182527,
+    "operating": 41224,
+    "net": 40269,
+    "cash": 65124,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+    "section": "2022 Form 10-K · Consolidated Statements of Income (p. 48) · Consolidated Statements of Cash Flows (p. 51)"
+  },
+  {
+    "year": 2021,
+    "revenue": 257637,
+    "operating": 78714,
+    "net": 76033,
+    "cash": 91652,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+    "section": "2022 Form 10-K · Consolidated Statements of Income (p. 48) · Consolidated Statements of Cash Flows (p. 51)"
+  },
+  {
+    "year": 2022,
+    "revenue": 282836,
+    "operating": 74842,
+    "net": 59972,
+    "cash": 91495,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+    "section": "2022 Form 10-K · Consolidated Statements of Income (p. 48) · Consolidated Statements of Cash Flows (p. 51)"
+  },
+  {
+    "year": 2023,
+    "revenue": 307394,
+    "operating": 84293,
+    "net": 73795,
+    "cash": 101746,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+    "section": "2025 Form 10-K · Consolidated Statements of Income (p. 49) · Consolidated Statements of Cash Flows (p. 52)"
+  },
+  {
+    "year": 2024,
+    "revenue": 350018,
+    "operating": 112390,
+    "net": 100118,
+    "cash": 125299,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+    "section": "2025 Form 10-K · Consolidated Statements of Income (p. 49) · Consolidated Statements of Cash Flows (p. 52)"
+  },
+  {
+    "year": 2025,
+    "revenue": 402836,
+    "operating": 129039,
+    "net": 132170,
+    "cash": 164713,
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+    "section": "2025 Form 10-K · Consolidated Statements of Income (p. 49) · Consolidated Statements of Cash Flows (p. 52)"
+  }
+]

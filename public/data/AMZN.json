@@ -1,0 +1,74 @@
+[
+  {
+    "year": 2018,
+    "revenue": 232887,
+    "operating": 12421,
+    "net": 10073,
+    "cash": 30723,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm",
+    "section": "FY2020 Form 10-K · Consolidated Statements of Operations (p. 39) / Cash Flows (p. 38)"
+  },
+  {
+    "year": 2019,
+    "revenue": 280522,
+    "operating": 14541,
+    "net": 11588,
+    "cash": 38514,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm",
+    "section": "FY2020 Form 10-K · Consolidated Statements of Operations (p. 39) / Cash Flows (p. 38)"
+  },
+  {
+    "year": 2020,
+    "revenue": 386064,
+    "operating": 22899,
+    "net": 21331,
+    "cash": 66064,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm",
+    "section": "FY2020 Form 10-K · Consolidated Statements of Operations (p. 39) / Cash Flows (p. 38)"
+  },
+  {
+    "year": 2021,
+    "revenue": 469822,
+    "operating": 24879,
+    "net": 33364,
+    "cash": 46327,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+    "section": "FY2022 Form 10-K · Consolidated Statements of Operations (p. 37) / Cash Flows (p. 36)"
+  },
+  {
+    "year": 2022,
+    "revenue": 513983,
+    "operating": 12248,
+    "net": -2722,
+    "cash": 46752,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+    "section": "FY2022 Form 10-K · Consolidated Statements of Operations (p. 37) / Cash Flows (p. 36)"
+  },
+  {
+    "year": 2023,
+    "revenue": 574785,
+    "operating": 36852,
+    "net": 30425,
+    "cash": 84946,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+    "section": "FY2025 Form 10-K · Consolidated Statements of Operations (p. 37) / Cash Flows (p. 36)"
+  },
+  {
+    "year": 2024,
+    "revenue": 637959,
+    "operating": 68593,
+    "net": 59248,
+    "cash": 115877,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+    "section": "FY2025 Form 10-K · Consolidated Statements of Operations (p. 37) / Cash Flows (p. 36)"
+  },
+  {
+    "year": 2025,
+    "revenue": 716924,
+    "operating": 79975,
+    "net": 77670,
+    "cash": 139514,
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+    "section": "FY2025 Form 10-K · Consolidated Statements of Operations (p. 37) / Cash Flows (p. 36)"
+  }
+]

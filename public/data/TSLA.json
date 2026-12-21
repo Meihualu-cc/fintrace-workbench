@@ -1,0 +1,74 @@
+[
+  {
+    "year": 2018,
+    "revenue": 21461,
+    "operating": -388,
+    "net": -1063,
+    "cash": 2098,
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+    "section": "FY2020 Form 10-K · Consolidated Statements of Operations (p. 55) / Cash Flows (p. 58)"
+  },
+  {
+    "year": 2019,
+    "revenue": 24578,
+    "operating": -69,
+    "net": -775,
+    "cash": 2405,
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+    "section": "FY2020 Form 10-K · Consolidated Statements of Operations (p. 55) / Cash Flows (p. 58)"
+  },
+  {
+    "year": 2020,
+    "revenue": 31536,
+    "operating": 1994,
+    "net": 862,
+    "cash": 5943,
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459021004599/tsla-10k_20201231.htm",
+    "section": "FY2020 Form 10-K · Consolidated Statements of Operations (p. 55) / Cash Flows (p. 58)"
+  },
+  {
+    "year": 2021,
+    "revenue": 53823,
+    "operating": 6523,
+    "net": 5644,
+    "cash": 11497,
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+    "section": "FY2022 Form 10-K · Consolidated Statements of Operations (p. 49) / Cash Flows (p. 52)"
+  },
+  {
+    "year": 2022,
+    "revenue": 81462,
+    "operating": 13656,
+    "net": 12587,
+    "cash": 14724,
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/tsla-20221231.htm",
+    "section": "FY2022 Form 10-K · Consolidated Statements of Operations (p. 49) / Cash Flows (p. 52)"
+  },
+  {
+    "year": 2023,
+    "revenue": 96773,
+    "operating": 8891,
+    "net": 14974,
+    "cash": 13256,
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+    "section": "FY2025 Form 10-K · Consolidated Statements of Operations (p. 50) / Cash Flows (p. 53)"
+  },
+  {
+    "year": 2024,
+    "revenue": 97690,
+    "operating": 7076,
+    "net": 7153,
+    "cash": 14923,
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+    "section": "FY2025 Form 10-K · Consolidated Statements of Operations (p. 50) / Cash Flows (p. 53)"
+  },
+  {
+    "year": 2025,
+    "revenue": 94827,
+    "operating": 4355,
+    "net": 3855,
+    "cash": 14747,
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+    "section": "FY2025 Form 10-K · Consolidated Statements of Operations (p. 50) / Cash Flows (p. 53)"
+  }
+]
