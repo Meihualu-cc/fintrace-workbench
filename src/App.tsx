@@ -389,6 +389,7 @@ export default function App() {
             </div>
             <div className={'aiWrap' + (assistant ? ' visible' : '')}>
               <Assistant
+                loading={loading}
                 assets={assets}
                 view={view}
                 open={show}

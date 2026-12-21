@@ -80,12 +80,14 @@ function Waves() {
 }
 
 export default function Assistant({
+  loading,
   assets,
   view,
   open,
   close,
   notify,
 }: Context & {
+  loading: boolean
   open: (e: Evidence) => void
   close: () => void
   notify: (s: string) => void
@@ -99,7 +101,8 @@ export default function Assistant({
   const stream = useRef<AbortController | null>(null)
   const feed = useRef<HTMLDivElement>(null)
   const writing = active?.status === 'writing'
-  const auto = comparison(assets, view.metric, view.end, view.diff)
+  // Keep existing evidence snapshots usable while waiting for all selected requests to settle.
+  const auto = loading ? { text: '', refs: [] } : comparison(assets, view.metric, view.end, view.diff)
   const current = active ?? auto
   const contextChanged =
     active &&
@@ -141,7 +144,7 @@ export default function Assistant({
   }
   async function send(q: string, retry?: Message) {
     const question = q.trim()
-    if (!question || !assets.length || (writing && !retry)) return
+    if (!question || !assets.length || ((writing || loading) && !retry)) return
     if (!retry) archive()
     const snapshot = retry ?? { mode, view, assets }
     const isLocal = snapshot.mode === '本地演示'
@@ -236,6 +239,10 @@ export default function Assistant({
               </button>
             )}
           </>
+        ) : loading ? (
+          <div role="status" className="scope">
+            正在加载所选公司财报，完成后即可提问…
+          </div>
         ) : (
           <h3>
             {view.end} 年{metrics[view.metric]}
@@ -249,7 +256,7 @@ export default function Assistant({
           {active?.status === 'stopped' && '已停止生成'}
           {active?.error && <span className="errorText">{active.error}</span>}
         </div>
-        {!writing && (
+        {!writing && (active || !loading) && (
           <div className="row answerTools">
             <span>{active ? '引用按提问时的数据保留' : `基于 ${assets.length} 份财报 · 自动摘要`}</span>
             {active && (
@@ -269,7 +276,7 @@ export default function Assistant({
             )}
           </div>
         )}
-        {!writing && (
+        {!writing && !loading && (
           <div className="prompts">
             <div>你可以继续问</div>
             {suggestions.map((s) => (
@@ -351,7 +358,12 @@ export default function Assistant({
               <Square size={13} fill="white" />
             </button>
           ) : (
-            <button type="submit" className="submit" aria-label="发送" disabled={!draft.trim()}>
+            <button
+              type="submit"
+              className="submit"
+              aria-label="发送"
+              disabled={loading || !draft.trim()}
+            >
               <ArrowUp size={19} />
             </button>
           )}

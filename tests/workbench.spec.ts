@@ -35,6 +35,7 @@ test('切换公司与财年、指标、图形，刷新后恢复，下载包含�
 test('点击折线末端、表格和问答引用可回到同一 SEC 报表', async ({ page }) => {
   await page.goto('./')
   await expect(page.locator('.chart svg')).toBeVisible()
+  await expect(page.locator('.company')).toHaveCount(3)
   const point = page.locator('.chart svg path[stroke="#285EFF" i][fill="#fff"]').last()
   await expect(point).toBeVisible({ timeout: 3500 })
   await point.click()
@@ -140,4 +141,34 @@ test('演示中断后重试可恢复完整回答，仍能核对引用', async ({
   await expect(page.locator('.errorText')).toHaveCount(0)
   await button(page, '查看引用 3').click()
   await expect(page.locator('.source-sheet')).toContainText('Cash Flows')
+})
+
+test('慢请求期间保留已到达的表格数据，等所选公司齐备再用全部数据回答', async ({ page }) => {
+  let release!: () => void
+  const held = new Promise<void>((resolve) => {
+    release = resolve
+  })
+  await page.route('**/GOOGL.json', async (route) => {
+    await held
+    await route.continue()
+  })
+  await page.goto('./', { waitUntil: 'domcontentloaded' })
+  try {
+    await expect(page.locator('.company')).toHaveCount(2)
+    await expect(page.locator('.feed')).toContainText('正在加载所选公司财报')
+    await expect(page.locator('.cite')).toHaveCount(0)
+    const draft = page.getByLabel('输入研究问题')
+    await draft.fill('对比各公司的净利润')
+    await expect(button(page, '发送')).toBeDisabled()
+    await draft.press('Enter')
+    await expect(page.locator('.question')).toHaveCount(0)
+    await expect(page.locator('.prompts')).toHaveCount(0)
+  } finally {
+    release()
+  }
+  await expect(page.locator('.company')).toHaveCount(3)
+  await button(page, '发送').click()
+  await expect(page.locator('.question')).toHaveText('对比各公司的净利润')
+  await expect(page.locator('.cite')).toHaveCount(3)
+  await expect(page.locator('.answer')).toContainText('Alphabet')
 })
