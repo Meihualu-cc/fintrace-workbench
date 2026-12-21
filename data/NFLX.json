@@ -1,0 +1,74 @@
+[
+  {
+    "year": 2018,
+    "revenue": 15794.341,
+    "operating": 1605.226,
+    "net": 1211.242,
+    "cash": -2680.479,
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528021000040/nflx-20201231.htm",
+    "section": "2020 Form 10-K · Consolidated Statements of Operations (p. 42) & Cash Flows (p. 44)"
+  },
+  {
+    "year": 2019,
+    "revenue": 20156.447,
+    "operating": 2604.254,
+    "net": 1866.916,
+    "cash": -2887.322,
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528021000040/nflx-20201231.htm",
+    "section": "2020 Form 10-K · Consolidated Statements of Operations (p. 42) & Cash Flows (p. 44)"
+  },
+  {
+    "year": 2020,
+    "revenue": 24996.056,
+    "operating": 4585.289,
+    "net": 2761.395,
+    "cash": 2427.077,
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000035/nflx-20221231.htm",
+    "section": "2022 Form 10-K · Consolidated Statements of Operations (p. 38) & Cash Flows (p. 40)"
+  },
+  {
+    "year": 2021,
+    "revenue": 29697.844,
+    "operating": 6194.509,
+    "net": 5116.228,
+    "cash": 392.61,
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000035/nflx-20221231.htm",
+    "section": "2022 Form 10-K · Consolidated Statements of Operations (p. 38) & Cash Flows (p. 40)"
+  },
+  {
+    "year": 2022,
+    "revenue": 31615.55,
+    "operating": 5632.831,
+    "net": 4491.924,
+    "cash": 2026.257,
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528023000035/nflx-20221231.htm",
+    "section": "2022 Form 10-K · Consolidated Statements of Operations (p. 38) & Cash Flows (p. 40)"
+  },
+  {
+    "year": 2023,
+    "revenue": 33723.297,
+    "operating": 6954.003,
+    "net": 5407.99,
+    "cash": 7274.301,
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+    "section": "2025 Form 10-K · Consolidated Statements of Operations (p. 39) & Cash Flows (p. 41)"
+  },
+  {
+    "year": 2024,
+    "revenue": 39000.966,
+    "operating": 10417.614,
+    "net": 8711.631,
+    "cash": 7361.364,
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+    "section": "2025 Form 10-K · Consolidated Statements of Operations (p. 39) & Cash Flows (p. 41)"
+  },
+  {
+    "year": 2025,
+    "revenue": 45183.036,
+    "operating": 13326.603,
+    "net": 10981.201,
+    "cash": 10149.273,
+    "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+    "section": "2025 Form 10-K · Consolidated Statements of Operations (p. 39) & Cash Flows (p. 41)"
+  }
+]
